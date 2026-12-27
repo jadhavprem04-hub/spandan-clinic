@@ -1,0 +1,258 @@
+@media (max-width: 1399.98px) {
+    .navbar {
+        min-height: 72px;
+    }
+
+    .navbar-collapse {
+        max-height: calc(100dvh - 164px);
+        overflow-y: auto;
+        margin-top: 10px;
+        padding: 16px;
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        background: var(--surface-color);
+        box-shadow: var(--card-shadow);
+    }
+
+    .navbar-nav {
+        align-items: stretch;
+    }
+
+    .navbar .nav-link {
+        padding: 9px 12px !important;
+    }
+
+    .navbar .nav-link::after {
+        display: none;
+    }
+
+    .navbar .nav-cta {
+        margin-top: 8px;
+    }
+
+}
+
+@media (max-width: 991.98px) {
+    .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-content {
+        min-height: auto;
+    }
+
+    .hero-copy {
+        max-width: 720px;
+    }
+
+
+
+    .doctor-portrait {
+        margin-inline: 7%;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .container-wide {
+        width: min(100% - 28px, 1180px);
+    }
+
+    .section-spacing {
+        padding-block: 64px;
+    }
+
+    .brand-mark {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand-name {
+        font-size: 1.08rem;
+    }
+
+    .brand-tagline {
+        font-size: 0.58rem;
+    }
+
+    .hero-content {
+        padding-block: 48px;
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(2.3rem, 11.5vw, 4rem);
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-actions .btn-clinic {
+        width: 100%;
+    }
+
+
+
+    .hero-emblem {
+        width: 190px;
+        height: 190px;
+    }
+
+    .hero-note { margin-inline: 0; }
+
+    .footer-main {
+        padding-block: 52px 36px;
+    }
+
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 480px) {
+    #booking .foundation-card { padding: 16px; }
+    #booking .choice-pair { font-size: 0.88rem; }
+}
+
+@media (min-width: 1400px) {
+    .navbar > .container-wide {
+        width: min(1480px, 98%);
+        flex-wrap: wrap;
+        column-gap: 10px;
+    }
+    .navbar .brand { flex-shrink: 0; }
+    .navbar .navbar-collapse { flex: 1 0 auto; }
+    .navbar .navbar-nav { margin-right: auto; }
+    .language-picker { order: 2; margin: 0; }
+    .navbar .nav-link { padding-inline: 5px !important; }
+    .navbar .nav-cta .btn-clinic { padding-inline: 14px; }
+}
+
+@media (max-width: 575.98px) {
+    .site-header .brand-tagline, .language-picker i { display: none; }
+    .site-header .brand-name { font-size: 1rem; max-width: 5.5em; }
+    .site-header .brand { gap: 5px; }
+    .language-picker { padding: 0 4px; margin-right: 4px; }
+}
+
+@media (max-width: 991.98px) {
+    #reviews { grid-auto-columns: calc((100% - 24px) / 2); }
+}
+
+@media (max-width: 675px) {
+    #reviews { grid-auto-columns: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #reviews { scroll-behavior: auto; }
+}
+
+
+
+@media (max-width: 991.98px) {
+    .service-links { grid-template-columns: 1fr 1fr; }
+    .home-contact { grid-template-columns: 1fr; gap: 28px; }
+    .hero-visual { width: min(100%, 430px); margin-inline: auto; }
+    .hero-grid { gap: 26px; }
+}
+
+@media (max-width: 767.98px) {
+    body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+    html { scroll-padding-bottom: 80px; }
+    .mobile-contact {
+        position: fixed;
+        inset: auto 0 0;
+        z-index: 1020;
+        display: flex;
+        background: white;
+        padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+        border-top: 1px solid var(--border-color);
+        box-shadow: 0 -4px 20px #16463812;
+    }
+    .mobile-contact > a:not(.whatsapp-float),
+    .mobile-contact .whatsapp-float {
+        display: flex;
+        flex: 1 1 auto;
+        position: static;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: auto;
+        height: auto;
+        min-height: 54px;
+        border-radius: 12px;
+        font: 700 0.75rem/1.4 var(--font-body);
+        color: var(--primary-dark);
+        background: white;
+        box-shadow: none;
+        text-align: center;
+    }
+    .mobile-contact .whatsapp-float span { display: block; }
+    .mobile-contact i { font-size: 1.15rem; }
+    .mobile-contact > a[href*="book-appointment"] {
+        background: var(--primary-color);
+        color: white;
+    }
+}
+
+@media (max-width: 640px) {
+    .service-links, .home-features { grid-template-columns: 1fr; gap: 12px; }
+    .service-links a { padding: 12px; }
+    #booking-summary { grid-template-columns: 1fr; gap: 0; }
+    #booking-summary dd { margin-bottom: 10px; }
+    .booking-actions .btn-clinic { flex: 1 1 auto; padding-inline: 14px; }
+    .booking-step h2 { font-size: 1.45rem; }
+}
+
+@media (max-width: 575.98px) {
+    .footer-main > .row { --bs-gutter-x: 1rem; }
+    .site-header .brand-mark { width: 36px; height: 36px; }
+    .doctor-card { padding-inline: 16px; }
+    .doctor-contact a { gap: 8px; padding-inline: 0; overflow-wrap: anywhere; }
+    .footer-links a { overflow-wrap: anywhere; }
+    .navbar .navbar-toggler { padding-inline: 6px; }
+}
+
+@media (min-width: 1400px) {
+    #theme-toggle { order: 3; margin: 0; }
+    .navbar .navbar-nav { gap: 1px; }
+}
+@media (max-width: 420px) {
+    .navbar .brand-name { font-size: 0.9rem; }
+    .navbar .brand-mark { width: 30px; height: 30px; }
+    #theme-toggle, .navbar .navbar-toggler { width: 38px; height: 38px; }
+    #theme-toggle { margin-right: 4px; }
+    .navbar .language-picker select { font-size: 0.82rem; }
+}
+@media (max-width: 767.98px) {
+    [data-bs-theme="dark"] .mobile-contact > a:not(.whatsapp-float),
+    [data-bs-theme="dark"] .mobile-contact .whatsapp-float { background: var(--surface-color); }
+    [data-bs-theme="dark"] .mobile-contact > a[href*="book-appointment"]:not(.whatsapp-float) { background: #14684e; }
+}
+
+@media (min-width: 1400px) and (max-width: 1510px) {
+    .navbar > .container-wide { column-gap: 6px; }
+    .navbar .language-picker { padding-inline: 5px; }
+    .navbar .language-picker i { display: none; }
+    .navbar .nav-link { padding-inline: 3px !important; }
+    .navbar .nav-cta { margin-left: 6px !important; }
+}
+
+@media (max-width: 767.98px) {
+    .delivery-card { grid-template-columns: minmax(0, 1fr); text-align: center; }
+    .delivery-art { order: 0; overflow: hidden; }
+    .delivery-art img {
+        width: min(100%, 340px);
+        justify-self: center;
+        margin-block: max(-10%, -34px);
+    }
+    .delivery-card .btn-clinic { padding-inline: 14px; }
+}
